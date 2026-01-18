@@ -1,0 +1,2 @@
+Compiling: compiler_tests/strings/search.c
+Compiled to: ./bin/output/compiler_tests_strings_search.s

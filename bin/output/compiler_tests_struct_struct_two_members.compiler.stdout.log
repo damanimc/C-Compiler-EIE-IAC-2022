@@ -1,0 +1,2 @@
+Compiling: compiler_tests/struct/struct_two_members.c
+Compiled to: ./bin/output/compiler_tests_struct_struct_two_members.s

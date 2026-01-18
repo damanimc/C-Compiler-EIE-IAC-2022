@@ -1,0 +1,2 @@
+Compiling: compiler_tests/struct/sizeof.c
+Compiled to: ./bin/output/compiler_tests_struct_sizeof.s

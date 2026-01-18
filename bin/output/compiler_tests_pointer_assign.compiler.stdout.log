@@ -1,0 +1,2 @@
+Compiling: compiler_tests/pointer/assign.c
+Compiled to: ./bin/output/compiler_tests_pointer_assign.s

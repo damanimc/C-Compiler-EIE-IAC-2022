@@ -1,0 +1,2 @@
+Compiling: compiler_tests/struct/struct_member_get.c
+Compiled to: ./bin/output/compiler_tests_struct_struct_member_get.s

@@ -1,0 +1,2 @@
+Compiling: compiler_tests/misc/typedef2.c
+Compiled to: ./bin/output/compiler_tests_misc_typedef2.s

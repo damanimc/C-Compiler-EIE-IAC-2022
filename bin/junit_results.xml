@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Integration test">
+<testcase name="compiler_tests/_example/example.c">
+</testcase>
+<testcase name="compiler_tests/array/declare_global.c">
+</testcase>
+<testcase name="compiler_tests/array/declare_local.c">
+</testcase>
+<testcase name="compiler_tests/array/index_constant.c">
+</testcase>
+<testcase name="compiler_tests/array/index_expression.c">
+</testcase>
+<testcase name="compiler_tests/array/index_variable.c">
+</testcase>
+<testcase name="compiler_tests/control_flow/for_multiple.c">
+</testcase>
+<testcase name="compiler_tests/control_flow/for_one.c">
+</testcase>
+<testcase name="compiler_tests/control_flow/for_zero_v1.c">
+</testcase>
+<testcase name="compiler_tests/control_flow/for_zero_v2.c">
+</testcase>
+<testcase name="compiler_tests/control_flow/if_else_false.c">
+</testcase>
+<testcase name="compiler_tests/control_flow/if_else_true.c">
+</testcase>
+<testcase name="compiler_tests/control_flow/if_false.c">
+</testcase>
+<testcase name="compiler_tests/control_flow/if_true.c">
+</testcase>
+<testcase name="compiler_tests/control_flow/sequence.c">
+</testcase>
+<testcase name="compiler_tests/control_flow/while_multiple.c">
+</testcase>
+<testcase name="compiler_tests/control_flow/while_once.c">
+</testcase>
+<testcase name="compiler_tests/control_flow/while_zero.c">
+</testcase>
+<testcase name="compiler_tests/default/test_ADD0.c">
+</testcase>
+<testcase name="compiler_tests/default/test_ADD1.c">
+</testcase>
+<testcase name="compiler_tests/default/test_CALL.c">
+</testcase>
+<testcase name="compiler_tests/default/test_LOCAL.c">
+</testcase>
+<testcase name="compiler_tests/default/test_RETURN.c">
+</testcase>
+<testcase name="compiler_tests/float/add_double.c">
+</testcase>
+<testcase name="compiler_tests/float/add.c">
+</testcase>
+<testcase name="compiler_tests/float/add_mul.c">
+</testcase>
+<testcase name="compiler_tests/float/mul_add.c">
+</testcase>
+<testcase name="compiler_tests/float/mul_double.c">
+</testcase>
+<testcase name="compiler_tests/float/mul.c">
+</testcase>
+<testcase name="compiler_tests/float/pow.c">
+</testcase>
+<testcase name="compiler_tests/functions/call_constant_external.c">
+</testcase>
+<testcase name="compiler_tests/functions/call_constant_internal.c">
+</testcase>
+<testcase name="compiler_tests/functions/call_five_args_external.c">
+</testcase>
+<testcase name="compiler_tests/functions/call_five_args_internal.c">
+</testcase>
+<testcase name="compiler_tests/functions/call_identity_external.c">
+</testcase>
+<testcase name="compiler_tests/functions/call_identity_internal.c">
+</testcase>
+<testcase name="compiler_tests/functions/call_mutual_recursive.c">
+</testcase>
+<testcase name="compiler_tests/functions/call_recursive_internal.c">
+</testcase>
+<testcase name="compiler_tests/functions/call_two_args_external.c">
+</testcase>
+<testcase name="compiler_tests/functions/call_two_args_internal.c">
+</testcase>
+<testcase name="compiler_tests/integer/add.c">
+</testcase>
+<testcase name="compiler_tests/integer/bitwise_and.c">
+</testcase>
+<testcase name="compiler_tests/integer/bitwise_or.c">
+</testcase>
+<testcase name="compiler_tests/integer/bitwise_xor.c">
+</testcase>
+<testcase name="compiler_tests/integer/div.c">
+</testcase>
+<testcase name="compiler_tests/integer/equal.c">
+</testcase>
+<testcase name="compiler_tests/integer/less_than.c">
+</testcase>
+<testcase name="compiler_tests/integer/less_than_equal.c">
+</testcase>
+<testcase name="compiler_tests/integer/logical_and.c">
+</testcase>
+<testcase name="compiler_tests/integer/logical_or.c">
+</testcase>
+<testcase name="compiler_tests/integer/mul.c">
+</testcase>
+<testcase name="compiler_tests/integer/sub.c">
+</testcase>
+<testcase name="compiler_tests/local_var/constant_initialiser.c">
+</testcase>
+<testcase name="compiler_tests/local_var/dual_var.c">
+</testcase>
+<testcase name="compiler_tests/local_var/expression_initialiser.c">
+</testcase>
+<testcase name="compiler_tests/local_var/identity.c">
+</testcase>
+<testcase name="compiler_tests/local_var/return_constant.c">
+</testcase>
+<testcase name="compiler_tests/local_var/scoped_var.c">
+</testcase>
+<testcase name="compiler_tests/local_var/single_var.c">
+</testcase>
+<testcase name="compiler_tests/misc/enum1.c">
+</testcase>
+<testcase name="compiler_tests/misc/enum2.c">
+</testcase>
+<testcase name="compiler_tests/misc/switch1.c">
+</testcase>
+<testcase name="compiler_tests/misc/switch2.c">
+</testcase>
+<testcase name="compiler_tests/misc/typedef1.c">
+</testcase>
+<testcase name="compiler_tests/misc/typedef2.c">
+</testcase>
+<testcase name="compiler_tests/pointer/addressof.c">
+</testcase>
+<testcase name="compiler_tests/pointer/arithmetic.c">
+</testcase>
+<testcase name="compiler_tests/pointer/assign.c">
+</testcase>
+<testcase name="compiler_tests/pointer/dereference.c">
+</testcase>
+<testcase name="compiler_tests/pointer/index.c">
+</testcase>
+<testcase name="compiler_tests/programs/fibonacci.c">
+</testcase>
+<testcase name="compiler_tests/programs/multiply.c">
+</testcase>
+<testcase name="compiler_tests/programs/sqrt.c">
+</testcase>
+<testcase name="compiler_tests/strings/chliteral.c">
+</testcase>
+<testcase name="compiler_tests/strings/escaped.c">
+</testcase>
+<testcase name="compiler_tests/strings/literal.c">
+</testcase>
+<testcase name="compiler_tests/strings/puts.c">
+</testcase>
+<testcase name="compiler_tests/strings/search.c">
+</testcase>
+<testcase name="compiler_tests/struct/sizeof.c">
+</testcase>
+<testcase name="compiler_tests/struct/struct_inst.c">
+</testcase>
+<testcase name="compiler_tests/struct/struct_member_get.c">
+</testcase>
+<testcase name="compiler_tests/struct/struct_member_set.c">
+</testcase>
+<testcase name="compiler_tests/struct/struct_two_members.c">
+</testcase>
+<testcase name="compiler_tests/types/sizeof_char_inst.c">
+</testcase>
+<testcase name="compiler_tests/types/sizeof_char_type.c">
+</testcase>
+<testcase name="compiler_tests/types/sizeof_int_inst.c">
+</testcase>
+<testcase name="compiler_tests/types/sizeof_int_type.c">
+</testcase>
+<testcase name="compiler_tests/types/unsigned.c">
+</testcase>
+</testsuite>

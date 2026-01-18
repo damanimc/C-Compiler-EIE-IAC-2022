@@ -1,0 +1,2 @@
+Compiling: compiler_tests/strings/puts.c
+Compiled to: ./bin/output/compiler_tests_strings_puts.s

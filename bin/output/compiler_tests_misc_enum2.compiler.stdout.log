@@ -1,0 +1,2 @@
+Compiling: compiler_tests/misc/enum2.c
+Compiled to: ./bin/output/compiler_tests_misc_enum2.s

@@ -1,0 +1,2 @@
+Compiling: compiler_tests/pointer/arithmetic.c
+Compiled to: ./bin/output/compiler_tests_pointer_arithmetic.s

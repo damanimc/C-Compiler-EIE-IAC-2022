@@ -1,0 +1,2 @@
+Compiling: compiler_tests/types/sizeof_int_type.c
+Compiled to: ./bin/output/compiler_tests_types_sizeof_int_type.s
